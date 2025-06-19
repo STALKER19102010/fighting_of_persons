@@ -1,11 +1,13 @@
 from klass_of_persons.tank  import tank
+
 quantity_players=2 # ввод кол-личества игроков
 name_of_players= {}#coздание словаря
-list_of_players=[]# создание списка
+list_of_players=[]# создание спискa
+a=1
+
 for i in range(quantity_players):#
     name_of_players[f"player{i+1}"]=input("") # здание словаря с иминами пользователей
+
 for numbers_of_players,name  in name_of_players.items() :# даём каждому игроку класс и вписываем туда его имя
     numbers_of_players=tank(name)#
-    list_of_players.append (numbers_of_players) #
-for i in list_of_players :#
-    print(i.name)
+    list_of_players.append (numbers_of_players) # cоздание перонажей
