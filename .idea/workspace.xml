@@ -4,11 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7133401d-046b-454e-bc2e-acf7dfa78790" name="Changes" comment="разработал класс танк">
+    <list default="true" id="7133401d-046b-454e-bc2e-acf7dfa78790" name="Changes" comment="добавление механики юоя">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/adding_players.py" beforeDir="false" afterPath="$PROJECT_DIR$/adding_players.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/fight.py" beforeDir="false" afterPath="$PROJECT_DIR$/fight.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/klass_of_persons/tank.py" beforeDir="false" afterPath="$PROJECT_DIR$/klass_of_persons/tank.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -92,7 +91,15 @@
       <option name="project" value="LOCAL" />
       <updated>1750075796746</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="добавление механики юоя">
+      <option name="closed" value="true" />
+      <created>1750349364893</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1750349364893</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -122,6 +129,7 @@
     <MESSAGE value="стадия 1" />
     <MESSAGE value="стадия 2" />
     <MESSAGE value="разработал класс танк" />
-    <option name="LAST_COMMIT_MESSAGE" value="разработал класс танк" />
+    <MESSAGE value="добавление механики юоя" />
+    <option name="LAST_COMMIT_MESSAGE" value="добавление механики юоя" />
   </component>
 </project>

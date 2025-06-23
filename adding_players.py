@@ -1,13 +1,44 @@
 from klass_of_persons.tank  import tank
 
-quantity_players=2 # ввод кол-личества игроков
-name_of_players= {}#coздание словаря
+while True:
+    try:
+        print("ввeдите кол-личества игроков (от 1 до 8 )")
+        quantity_players=int(input()) # ввод кол-личества игроков
+        if quantity_players <= 1:
+            print("нихватка игроков")
+
+
+        elif quantity_players > 8:
+            print("слишком много игроков")
+        else:
+            break
+
+    except:
+        print("введите число")
+
+
+
+list_of_name= []#coздание словаря
 list_of_players=[]# создание спискa
-a=1
+
 
 for i in range(quantity_players):#
-    name_of_players[f"player{i+1}"]=input("") # здание словаря с иминами пользователей
+    while True:
+        print("ввидите имя от 1 до 15 символов")
+        name=input("")
+        if len(name)>15:
+            print("слишком много символов")
+        elif len(name)==0:
+            print("слишком мало символов")
+        elif name in list_of_name:
+            print("данное имя уже используется")
+        else:
+            break
 
-for numbers_of_players,name  in name_of_players.items() :# даём каждому игроку класс и вписываем туда его имя
-    numbers_of_players=tank(name)#
-    list_of_players.append (numbers_of_players) # cоздание перонажей
+    list_of_players.append([f"player{i+1}"])
+    list_of_players[len(list_of_players)-1]=tank(name)
+    list_of_name.append(name)
+
+
+
+
