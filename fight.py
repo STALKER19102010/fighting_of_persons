@@ -2,20 +2,21 @@ from adding_players import  list_of_players
 while True:
 
     for attacking_player in list_of_players:
-        while True:
-            defending_player=input(f"игрок {attacking_player.name} напишите кому вы хотите нанести урон")
-            name_in_list=False
-            for player_x in list_of_players:
-                if player_x.name == defending_player:
-                    defending_player = player_x
-                    attacking_player.deal_damage()
-                    print(f"{attacking_player.name} наносит  {defending_player.name}  {attacking_player.damage} урона")
+        for i in range(attacking_player.speed):
+            while True:
+                defending_player=input(f"игрок {attacking_player.name} напишите кому вы хотите нанести урон {i+1}-ой аттакой")
+                name_in_list=False
+                for player_x in list_of_players:
+                    if player_x.name == defending_player:
+                        defending_player = player_x
+                        attacking_player.deal_damage()
+                        print(f"{attacking_player.name} наносит  {defending_player.name}  {attacking_player.damage} урона")
 
-                    defending_player.take_damage(attacking_player.damage)
-                    name_in_list = True
-            if name_in_list==True:
-                break
-            print("неправельное имя игрока")
+                        defending_player.take_damage(attacking_player.damage)
+                        name_in_list = True
+                if name_in_list==True:
+                    break
+                print("неправельное имя игрока")
 
 
 

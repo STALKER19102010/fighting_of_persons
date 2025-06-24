@@ -4,10 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7133401d-046b-454e-bc2e-acf7dfa78790" name="Changes" comment="добавление механики юоя">
+    <list default="true" id="7133401d-046b-454e-bc2e-acf7dfa78790" name="Changes" comment="обработка ошибок и ограничения">
+      <change afterPath="$PROJECT_DIR$/klass_of_persons/killer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/adding_players.py" beforeDir="false" afterPath="$PROJECT_DIR$/adding_players.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/fight.py" beforeDir="false" afterPath="$PROJECT_DIR$/fight.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/klass_of_persons/tank.py" beforeDir="false" afterPath="$PROJECT_DIR$/klass_of_persons/tank.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/пояснения" beforeDir="false" afterPath="$PROJECT_DIR$/пояснения" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,7 +28,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="master" />
+        <entry key="$PROJECT_DIR$" value="tank" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -40,17 +44,19 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Python.adding_players.executor&quot;: &quot;Run&quot;,
-    &quot;Python.fight.executor&quot;: &quot;Run&quot;,
-    &quot;Python.tank.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;tank&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/ fighting_of_persons&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.adding_players.executor": "Run",
+    "Python.fight.executor": "Run",
+    "Python.killer.executor": "Run",
+    "Python.tank.executor": "Run",
+    "Python.tests.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "klass-killer",
+    "last_opened_file_path": "D:/ fighting_of_persons"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -99,7 +105,15 @@
       <option name="project" value="LOCAL" />
       <updated>1750349364893</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="обработка ошибок и ограничения">
+      <option name="closed" value="true" />
+      <created>1750657559898</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1750657559898</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -113,7 +127,7 @@
                   <entry key="branch">
                     <value>
                       <list>
-                        <option value="tank" />
+                        <option value="klass-killer" />
                       </list>
                     </value>
                   </entry>
@@ -130,6 +144,7 @@
     <MESSAGE value="стадия 2" />
     <MESSAGE value="разработал класс танк" />
     <MESSAGE value="добавление механики юоя" />
-    <option name="LAST_COMMIT_MESSAGE" value="добавление механики юоя" />
+    <MESSAGE value="обработка ошибок и ограничения" />
+    <option name="LAST_COMMIT_MESSAGE" value="обработка ошибок и ограничения" />
   </component>
 </project>

@@ -1,5 +1,5 @@
 from klass_of_persons.tank  import tank
-
+from klass_of_persons.killer   import killer
 while True:
     try:
         print("ввeдите кол-личества игроков (от 1 до 8 )")
@@ -15,7 +15,7 @@ while True:
 
     except:
         print("введите число")
-
+list_of_klass=[tank,killer]
 
 
 list_of_name= []#coздание словаря
@@ -36,7 +36,7 @@ for i in range(quantity_players):#
             break
 
     list_of_players.append([f"player{i+1}"])
-    list_of_players[len(list_of_players)-1]=tank(name)
+    list_of_players[len(list_of_players)-1]=list_of_klass[numb_of_klass](name)
     list_of_name.append(name)
 
 
