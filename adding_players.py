@@ -1,5 +1,6 @@
 from klass_of_persons.tank  import tank
 from klass_of_persons.killer   import killer
+from klass_of_persons.mag    import mag
 while True:
     try:
         print("ввeдите кол-личества игроков (от 1 до 8 )")
@@ -15,7 +16,7 @@ while True:
 
     except:
         print("введите число")
-list_of_klass=[tank,killer]
+list_of_klass=[tank,killer,mag ]
 
 
 list_of_name= []#coздание словаря
@@ -24,16 +25,26 @@ list_of_players=[]# создание спискa
 
 for i in range(quantity_players):#
     while True:
-        print("ввидите имя от 1 до 15 символов")
-        name=input("")
-        if len(name)>15:
-            print("слишком много символов")
-        elif len(name)==0:
-            print("слишком мало символов")
-        elif name in list_of_name:
-            print("данное имя уже используется")
-        else:
-            break
+        try:
+
+            print("введите номер класса")
+            numb_of_klass=int((input("")))-1
+
+            if numb_of_klass in range(len(list_of_klass)):
+                print("ввидите имя от 1 до 15 символов")
+                name=input("")
+                if len(name)>15:
+                    print("слишком много символов")
+                elif len(name)==0:
+                    print("слишком мало символов")
+                elif name in list_of_name:
+                    print("данное имя уже используется")
+                else:
+                    break
+            else:
+                print("")
+        except:
+            print("вы ввели несоответствующий символ")
 
     list_of_players.append([f"player{i+1}"])
     list_of_players[len(list_of_players)-1]=list_of_klass[numb_of_klass](name)

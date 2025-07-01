@@ -1,4 +1,9 @@
+from operator import index
+
 a=["a","b"]
-c=int(input())
-if c in range(len(a)):
-    print("c")
+c=a.index("b")
+print(a[(c+1)%len(a) ])
+d=a.index("b")
+print(a[d])
+c=d
+print(a[c])
