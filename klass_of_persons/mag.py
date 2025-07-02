@@ -56,7 +56,8 @@ class mag:
                         attacking_player.deal_damage()
                         print(
                             f"{attacking_player.name} наносит  {defending_player.name}  {attacking_player.damage} урона")
-
+                        if attacking_player.name ==defending_player.name:
+                            self.damage=0
                         defending_player.take_damage(self.damage )
                         name_in_list = True
                         player_num = list_of_players.index(player_x)
