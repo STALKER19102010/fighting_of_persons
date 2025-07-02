@@ -5,12 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7133401d-046b-454e-bc2e-acf7dfa78790" name="Changes" comment="добавления нового класса убийца&#10;добавление возможности выбрать класс&#10;добавление возможности нанести урон нескольким врагам">
-      <change afterPath="$PROJECT_DIR$/klass_of_persons/mag.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/klass_of_persons/healer.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/adding_players.py" beforeDir="false" afterPath="$PROJECT_DIR$/adding_players.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/fight.py" beforeDir="false" afterPath="$PROJECT_DIR$/fight.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/klass_of_persons/killer.py" beforeDir="false" afterPath="$PROJECT_DIR$/klass_of_persons/killer.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/klass_of_persons/tank.py" beforeDir="false" afterPath="$PROJECT_DIR$/klass_of_persons/tank.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/tests.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -44,20 +43,20 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Python.adding_players.executor": "Run",
-    "Python.fight.executor": "Run",
-    "Python.killer.executor": "Run",
-    "Python.mag.executor": "Run",
-    "Python.tank.executor": "Run",
-    "Python.tests.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "klass-killer",
-    "last_opened_file_path": "D:/ fighting_of_persons"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.adding_players.executor&quot;: &quot;Run&quot;,
+    &quot;Python.fight.executor&quot;: &quot;Run&quot;,
+    &quot;Python.killer.executor&quot;: &quot;Run&quot;,
+    &quot;Python.mag.executor&quot;: &quot;Run&quot;,
+    &quot;Python.tank.executor&quot;: &quot;Run&quot;,
+    &quot;Python.tests.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;klass-killer&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/ fighting_of_persons&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -122,7 +121,15 @@
       <option name="project" value="LOCAL" />
       <updated>1750748826189</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="добавления нового класса убийца&#10;добавление возможности выбрать класс&#10;добавление возможности нанести урон нескольким врагам">
+      <option name="closed" value="true" />
+      <created>1751355386738</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1751355386738</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">

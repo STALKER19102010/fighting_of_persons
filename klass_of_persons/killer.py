@@ -55,3 +55,4 @@ class killer:
             print(f"игрок {list_of_players[0].name} победил")
             exit()
 
+
