@@ -1,3 +1,7 @@
-from operator import index
-c=["v","33"]
-print(c[1])
+def a():
+    return "continue"
+for io in range(3):
+
+    if io==1:
+        continue
+    print(io)
