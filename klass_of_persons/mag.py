@@ -19,8 +19,10 @@ class mag:
         self.defending_player = defending_player
         self.numb_att=numb_att
         defending_player=defending_player
-        if numb_att<=0:
+
+        if numb_att==0:
             self.burning_persons = []
+            self.burning_persons.append(defending_player)
         if defending_player not in self.burning_persons and defending_player.name != self.name:
             self.burning_persons.append(defending_player)
 

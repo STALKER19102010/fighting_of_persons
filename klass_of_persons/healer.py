@@ -28,22 +28,19 @@ class healer:
     def heal(self,defending_player,fight):
         self.defending_player = defending_player
         self.fight = fight
+        self.healing = random.randint(5, 40)
 
-
-        healing = random.randint(5, 40)
-        if self.HP + healing > 250:
-            healing = 250 - self.HP
-
-
+        if self.HP + self.healing > 250:
+            self.healing = 250 - self.HP
         if self.HP<250:
-            print(f"игрок {self.name} востонавливает {healing} HP ")
-            print(f"{self.HP} + {healing}")
-            self.HP += healing
-            print(f"{self.HP}")
+            self.HP += self.healing
             return True
         else:
             print("макс.НР")
             return False
+
+
+
 
 
 

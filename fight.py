@@ -11,18 +11,24 @@ def passs():
 def print_():
 
     passs()
-    numbattack = 0
+
     for player in list_of_players:
 
-        if defending_player.HP <= 0:
-            print(f"игрок {defending_player.name} погиб\n")
-            list_of_players.remove(defending_player)
+        if player.HP <= 0:
+            print(f"игрок {player.name} погиб\n")
+            list_of_players.remove(player)
         if len(list_of_players) <= 1:
             print(f"игрок {list_of_players[0].name} победил\n")
             exit()
         if player.name in deff_players  :
-            print(f"{player.name}: {defending_player.HP} - {deff_players[player.name]}")
-            numbattack+=1
+            if deff_players[player.name]>0:
+                print(f"{player.name}: {player.HP} + {deff_players[player.name]}")
+
+            elif deff_players[player.name]<0:
+                print(f"{player.name}: {player.HP}  {deff_players[player.name]}")
+            else:
+                print(f"{player.name}: {player.HP} ")
+
         else:
             print(f"{player.name}: {player.HP} ")
 
@@ -70,7 +76,10 @@ while True:
             elif defending_player==attacking_player:
                 if attacking_player.clas == "целитель":
                     if attacking_player.heal(defending_player, fight) == True:
-                        attacking_player.heal(defending_player,fight)
+                        if defending_player.name not in deff_players:
+                            deff_players[defending_player.name] = attacking_player.healing
+                        elif defending_player.name in deff_players:
+                            deff_players[defending_player.name] += attacking_player.healing
                         continue
 
                 pass
@@ -84,11 +93,11 @@ while True:
                 defending_player.HP -= attacking_player_damage
 
                 if defending_player.name not in deff_players:
-                    deff_players [defending_player.name]=attacking_player_damage
+                    deff_players [defending_player.name]=-attacking_player_damage
+                elif defending_player.name in deff_players:
+                    deff_players[defending_player.name]-=attacking_player_damage
 
-                input(" нажмите 'Enter' чтобы продолжить")
-
-
+        input(" нажмите 'Enter' чтобы продолжить")
         print_()
         print(f"\n"*4)
         deff_players = {}

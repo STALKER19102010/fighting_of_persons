@@ -1,4 +1,3 @@
-print("Hello world")
 from klass_of_persons.tank import tank
 from klass_of_persons.killer import killer
 from klass_of_persons.mag import mag

@@ -5,15 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7133401d-046b-454e-bc2e-acf7dfa78790" name="Changes" comment="стадия 1">
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/adding_players.py" beforeDir="false" afterPath="$PROJECT_DIR$/adding_players.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/fight.py" beforeDir="false" afterPath="$PROJECT_DIR$/fight.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/klass_of_persons/healer.py" beforeDir="false" afterPath="$PROJECT_DIR$/klass_of_persons/healer.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/klass_of_persons/killer.py" beforeDir="false" afterPath="$PROJECT_DIR$/klass_of_persons/killer.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/klass_of_persons/mag.py" beforeDir="false" afterPath="$PROJECT_DIR$/klass_of_persons/mag.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/klass_of_persons/tank.py" beforeDir="false" afterPath="$PROJECT_DIR$/klass_of_persons/tank.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
